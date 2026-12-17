@@ -186,3 +186,5 @@ await runBot({
     return out;
   },
 });
+
+// tuned variant: stake 0.25 SOL, minBuyers 10, maxHold 600 slots
