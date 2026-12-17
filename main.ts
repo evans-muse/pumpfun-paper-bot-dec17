@@ -187,4 +187,4 @@ await runBot({
   },
 });
 
-// tuned variant: stake 0.25 SOL, minBuyers 10, maxHold 600 slots
+// tuned variant v2: stake 0.25 SOL, minBuyers 10, maxHold 600 slots, confirmed-only entries
